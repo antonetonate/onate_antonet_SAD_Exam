@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kapihan sa Bayan | Local Coffee & Bakeshop</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Kapihan sa Bayan</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Visit Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Freshly Roasted Local Coffee & Warm Pastries</h1>
+      <p>Locally sourced beans from Leyte highlands, brewed daily for students, remote workers, and neighbors.</p>
+      <a href="#menu" class="btn">Explore Our Menu</a>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Our Story</h2>
+      <p class="section-desc">
+        Founded in 2024, Kapihan sa Bayan partners directly with local farmers to serve sustainable, small-batch coffee alongside homemade pan de sal and ensaymada. No pretentious menu just good coffee and fast WiFi.
+      </p>
+    </div>
+  </section>
+
+  <section id="menu" class="section bg-light">
+    <div class="container">
+      <h2>Customer Favorites</h2>
+      <div class="menu-grid">
+        <div class="card">
+          <h3>Barako Cold Brew</h3>
+          <p>Steeped for 18 hours for a smooth, bold chocolatey finish.</p>
+          <span class="price">₱110</span>
+        </div>
+        <div class="card">
+          <h3>Spanish Latte</h3>
+          <p>Double espresso shot blended with creamy condensed milk.</p>
+          <span class="price">₱130</span>
+        </div>
+        <div class="card">
+          <h3>Tablea Hot Chocolate</h3>
+          <p>Rich, traditional roasted cacao whisked to perfection.</p>
+          <span class="price">₱120</span>
+        </div>
+        <div class="card">
+          <h3>Cheese Ensaymada</h3>
+          <p>Soft brioche topped with butter, sugar, and aged cheddar.</p>
+          <span class="price">₱75</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hours" class="section">
+    <div class="container contact-box">
+      <h2>Visit & Inquiry</h2>
+      <p><strong>Location:</strong>Barugo, Leyte</p>
+      <p><strong>Hours:</strong> Monday – Sunday | 7:00 AM – 8:00 PM</p>
+
+      <form id="inquiry-form" class="inquiry-form">
+        <input type="text" id="customer-name" placeholder="Your Name" required />
+        <input type="text" id="customer-msg" placeholder="Order inquiry or catering question..." required />
+        <button type="submit" class="btn">Send Inquiry</button>
+      </form>
+      <p id="form-feedback" class="feedback"></p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Kapihan sa Bayan.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
